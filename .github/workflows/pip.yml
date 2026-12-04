@@ -27,7 +27,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: [ubuntu-latest, macos-14]
+        platform: [ubuntu-latest, macos-latest]
     steps:
       - uses: actions/checkout@v5
       - name: Install GNU Fortran
@@ -54,8 +54,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: [ubuntu-latest, macos-14]
-        python-version: ["3.13"]
+        platform: [ubuntu-latest, macos-latest]
+        python-version: ["3.14"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

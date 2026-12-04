@@ -1,4 +1,4 @@
-cmake_minimum_required (VERSION 3.15..3.22)
+cmake_minimum_required (VERSION 3.22)
 
 # Set a default build type if none was specified
 if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)

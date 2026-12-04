@@ -6,3 +6,11 @@ requires = [
     "scikit-build>=0.15.0",
 ]
 build-backend = "setuptools.build_meta"
+
+[tool.cibuildwheel]
+# Missing the wheel for 3.14
+build = "cp314-*"
+
+[tool.cibuildwheel.macos.environment]
+# Change requested by github's action
+MACOSX_DEPLOYMENT_TARGET = "26.0"
